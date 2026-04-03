@@ -1,0 +1,6 @@
+framework module Pods_132ZexporsankeXelnil {
+  umbrella header "Pods-132ZexporsankeXelnil-umbrella.h"
+
+  export *
+  module * { export * }
+}
